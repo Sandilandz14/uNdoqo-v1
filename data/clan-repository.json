@@ -1,0 +1,1014 @@
+[
+  {
+    "name": "AmaXhosa",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Umbuso wesiseko",
+        "kind": "Bloodline group",
+        "summary": "Foundational Xhosa bloodlines in the project outline, organised around Pre-Tshawe lineages and royal houses.",
+        "children": [
+          {
+            "name": "Pre-Tshawe",
+            "kind": "Bloodline group",
+            "summary": "Lineages placed before Tshawe in the project outline.",
+            "children": [
+              {
+                "name": "AmaNzotho",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaNkabane",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaBamba",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "AmaKomkhulu",
+            "kind": "Bloodline group",
+            "summary": "Royal bloodlines in the project outline.",
+            "children": [
+              {
+                "name": "AmaTshawe",
+                "kind": "Royal lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaCirha",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [
+                  {
+                    "name": "AmaKhwemte",
+                    "kind": "Related group",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  },
+                  {
+                    "name": "amaNtakwenda",
+                    "kind": "Related group",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  }
+                ],
+                "aliases": []
+              },
+              {
+                "name": "AmaJwarha",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "AmaTshawe",
+            "kind": "Bloodline group",
+            "summary": "Tshawe bloodline in the project outline.",
+            "children": [
+              {
+                "name": "ImiDange",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaTogu",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaGwali",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaMbalu",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaHleke",
+                "kind": "Lineage",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "AmaGcaleka",
+                "kind": "Royal branch",
+                "summary": "iNdlu enkulu / Senior House.",
+                "children": [
+                  {
+                    "name": "iTsonyana",
+                    "kind": "Named group",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  }
+                ],
+                "aliases": []
+              },
+              {
+                "name": "AmaRharhabe",
+                "kind": "Royal branch",
+                "summary": "uKunene / Right-hand House.",
+                "children": [
+                  {
+                    "name": "AmaMbombo",
+                    "kind": "Ibandla (warrior group)",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  },
+                  {
+                    "name": "AmaMbede",
+                    "kind": "Ibandla (warrior group)",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  },
+                  {
+                    "name": "Umngcangcathelo",
+                    "kind": "Named group",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  }
+                ],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      },
+      {
+        "name": "Izizwe ezingeneleleyo",
+        "kind": "Community history",
+        "summary": "Incorporated nations and communities in the project outline.",
+        "children": [
+          {
+            "name": "Khoe",
+            "kind": "Community grouping",
+            "summary": null,
+            "children": [
+              {
+                "name": "amaGqwashu",
+                "kind": "Named group",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "amaNqarhwane",
+                "kind": "Named group",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "isiThathu",
+                "kind": "Named group",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "!Kwi",
+            "kind": "Language-family association",
+            "summary": null,
+            "children": [
+              {
+                "name": "abaThwa bakaHoho",
+                "kind": "Named group",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "AmaMfene",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaMvulane",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaVundle",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaBhanqo",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaNgqosini",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "!Gonakua",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "!Koranna",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "Nama / Damara",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "Qhakancu",
+            "kind": "Named group",
+            "summary": "The project outline associates this entry with !Kwi–Taa–Tshua. The basis of that association needs documentation.",
+            "children": [],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      },
+      {
+        "name": "Izizwe zabaphambukeli",
+        "kind": "Community history",
+        "summary": "Refugee nations in the project outline.",
+        "children": [
+          {
+            "name": "AmaZizi",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaHlubi",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaBhele",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaNgwane",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "iNtlangwini",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Xhosa"
+    ]
+  },
+  {
+    "name": "AmaMpondo",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Mpondo"
+    ]
+  },
+  {
+    "name": "AmaMpondomse",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Mpondomse",
+      "AmaMpondomise"
+    ]
+  },
+  {
+    "name": "BaPedi",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Named clans and communities",
+        "kind": "Community and lineage index",
+        "summary": "Clans and communities listed under BaPedi in the project outline. Placement in the three historical groups is pending.",
+        "children": [
+          {
+            "name": "BaKgatla clans",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "BaKoni",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "BaKgalaka",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "BaRoka",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "BaKgothu",
+            "kind": "Named group",
+            "summary": "The project outline associates this name with !Koranna.",
+            "children": [],
+            "aliases": [
+              "!Koranna"
+            ]
+          }
+        ],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Pedi"
+    ]
+  },
+  {
+    "name": "Basotho",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Named clans and communities",
+        "kind": "Community and lineage index",
+        "summary": "Clans and communities listed under Basotho in the project outline. Placement in the three historical groups is pending.",
+        "children": [
+          {
+            "name": "BaFokeng",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "BaKoen",
+            "kind": "Named group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "Baroa",
+            "kind": "Named group",
+            "summary": "Related names supplied in the project outline.",
+            "children": [],
+            "aliases": [
+              "!Khuai!kwe",
+              "||u||e"
+            ]
+          },
+          {
+            "name": "BaKgothu",
+            "kind": "Named group",
+            "summary": "The project outline associates this name with !Koranna.",
+            "children": [],
+            "aliases": [
+              "!Koranna"
+            ]
+          }
+        ],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Sotho"
+    ]
+  },
+  {
+    "name": "BaPhuthi",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Phuthi"
+    ]
+  },
+  {
+    "name": "AmaZulu",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Zulu"
+    ]
+  },
+  {
+    "name": "EmaSwati",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Swati"
+    ]
+  },
+  {
+    "name": "Ndebele",
+    "kind": "Nation or community",
+    "summary": null,
+    "children": [
+      {
+        "name": "Foundational lineages",
+        "kind": "Bloodline group",
+        "summary": "Records the founding lineages and houses in the supplied classification.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Incorporated communities",
+        "kind": "Community history",
+        "summary": "Records communities incorporated into the wider polity.",
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "Refugee and migrant communities",
+        "kind": "Community history",
+        "summary": "Records communities associated with refuge or migration.",
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Khoe-Kwadi",
+    "kind": "Language grouping",
+    "summary": "Language-family index from the project outline. The people names and speech varieties below are listed for research.",
+    "children": [
+      {
+        "name": "Khoe languages",
+        "kind": "Language grouping",
+        "summary": "The outline lists Khoemana, Khoekhoegowab and Khwedam in this section.",
+        "children": [
+          {
+            "name": "Khoemana",
+            "kind": "Language grouping",
+            "summary": "The outline associates Khoemana with !Kora and Xiri.",
+            "children": [
+              {
+                "name": "!Kora",
+                "kind": "Community",
+                "summary": "Person terms supplied: Khoe, khweb and Khoes.",
+                "children": [],
+                "aliases": [
+                  "!Koranna",
+                  "Korana"
+                ]
+              },
+              {
+                "name": "Xiri",
+                "kind": "Community",
+                "summary": "Person terms supplied: khoe, khoeb and khoib.",
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "Khoekhoegowab",
+            "kind": "Language grouping",
+            "summary": "The outline associates this language with Nama and Damara / #Nukhoen and lists Damagowab as a related name.",
+            "children": [
+              {
+                "name": "Nama",
+                "kind": "Community",
+                "summary": "Person terms supplied: Khoe, khoeb and khoes.",
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Damara / #Nukhoen",
+                "kind": "Community",
+                "summary": null,
+                "children": [],
+                "aliases": [
+                  "Damagowab"
+                ]
+              }
+            ],
+            "aliases": [
+              "Khoegowab"
+            ]
+          },
+          {
+            "name": "Khwedam",
+            "kind": "Language grouping",
+            "summary": "The outline identifies Kxwe / Khwe as people names and Khwedam as a language name.",
+            "children": [],
+            "aliases": [
+              "Kxwe",
+              "Khwe",
+              "Khoedam"
+            ]
+          },
+          {
+            "name": "Other names in the Khoe notes",
+            "kind": "Research index",
+            "summary": "Community and language names listed together in the supplied notes. Their individual classifications need sources.",
+            "children": [
+              {
+                "name": "||Ganakhwe",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "|Gwikhwe",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "#Aiti",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hai||om",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Naro / ||Eikhwe",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ts’ixa",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hukwe",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xukwe",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tshua",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tjwa (Tjwao)",
+                "kind": "Catalogue term",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Tuu",
+    "kind": "Language grouping",
+    "summary": "The outline records Tuu and !Kwi as person terms. The catalogue also uses Tuu as a language-family label.",
+    "children": [
+      {
+        "name": "Taa",
+        "kind": "Language grouping",
+        "summary": null,
+        "children": [
+          {
+            "name": "ǃXóõ",
+            "kind": "Dialect cluster",
+            "summary": null,
+            "children": [],
+            "aliases": [
+              "!Xoo"
+            ]
+          },
+          {
+            "name": "Lower Nossob †",
+            "kind": "Language grouping",
+            "summary": null,
+            "children": [
+              {
+                "name": "ǀʼAuni",
+                "kind": "Dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ǀHaasi",
+                "kind": "Dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      },
+      {
+        "name": "ǃKwi (ǃUi)",
+        "kind": "Language grouping",
+        "summary": null,
+        "children": [
+          {
+            "name": "ǀXam †",
+            "kind": "Language grouping",
+            "summary": "Dialect cluster in the project outline.",
+            "children": [
+              {
+                "name": "Nǀuusaa",
+                "kind": "Dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": [
+              "|Xam"
+            ]
+          },
+          {
+            "name": "Eastern languages and dialects",
+            "kind": "Language grouping",
+            "summary": null,
+            "children": [
+              {
+                "name": "ǁXegwi †",
+                "kind": "Language or dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Seroa †",
+                "kind": "Language or dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ǁKuǁʼe †",
+                "kind": "Language or dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Boshof ǃUi †",
+                "kind": "Language or dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ǃGãǃne †",
+                "kind": "Language or dialect",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "Ghaap-Khalahari",
+            "kind": "Language grouping",
+            "summary": null,
+            "children": [
+              {
+                "name": "Nǁng",
+                "kind": "Dialect cluster",
+                "summary": "Listed as moribund in the project notes.",
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Danster ǃUi",
+                "kind": "Language grouping",
+                "summary": null,
+                "children": [
+                  {
+                    "name": "ǂUngkue †",
+                    "kind": "Language or dialect",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  },
+                  {
+                    "name": "ǁKā †",
+                    "kind": "Language or dialect",
+                    "summary": null,
+                    "children": [],
+                    "aliases": []
+                  }
+                ],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          }
+        ],
+        "aliases": [
+          "!Kwi",
+          "!Ui"
+        ]
+      }
+    ],
+    "aliases": [
+      "!Kwingkia"
+    ]
+  },
+  {
+    "name": "Kx’a",
+    "kind": "Language grouping",
+    "summary": "The project outline records !Xun, !Kung and Ju (Dzhu, Zhu) as person names.",
+    "children": [
+      {
+        "name": "Ju / Juu",
+        "kind": "Language grouping",
+        "summary": null,
+        "children": [],
+        "aliases": [
+          "Dzhu",
+          "Zhu",
+          "!Xun",
+          "!Kung"
+        ]
+      },
+      {
+        "name": "ǂHoan",
+        "kind": "Catalogue term",
+        "summary": null,
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "!Kungtali",
+        "kind": "Catalogue term",
+        "summary": null,
+        "children": [],
+        "aliases": []
+      },
+      {
+        "name": "!O !Kung",
+        "kind": "Catalogue term",
+        "summary": null,
+        "children": [],
+        "aliases": []
+      }
+    ],
+    "aliases": [
+      "Kxa",
+      "Kx'a"
+    ]
+  }
+]

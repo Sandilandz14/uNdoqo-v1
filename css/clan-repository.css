@@ -1,0 +1,17 @@
+.clan-repository-content { padding: 48px var(--site-pad); }
+.und-note{color:#475569;font-size:14px;margin-top:12px}
+.und-image-hero{background-position:center;background-size:cover}
+.und-section-title{font-size:clamp(27px,3vw,43px);line-height:1.15;margin-bottom:15px}
+.und-repository-search{padding:12px;width:100%;max-width:500px;border:1px solid #aaa}
+.und-repository-list{margin:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}
+.und-repository-list article{border:1px solid #ddd;padding:18px;border-radius:8px;background:white}
+.und-repository-list small{color:#546360}
+.repository-controls { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0 1rem; }
+.repository-controls > div { flex: 1 1 240px; }
+.repository-controls label { display: block; margin-bottom: .35rem; }
+.repository-controls input, .repository-controls select { box-sizing: border-box; max-width: none; width: 100%; padding: 12px; background: #fff; color: #102523; border: 1px solid #aaa; border-radius: 6px; }
+.und-repository-list { display: block; }
+.und-repository-list article + article { margin-top: 1rem; }
+.und-repository-list details { margin-top: .75rem; }
+.und-repository-list details > section { margin: .75rem 0 0; padding: .75rem 0 .25rem .9rem; border-left: 2px solid #cbd9d6; }
+.und-repository-list summary { cursor: pointer; color: #07574e; font-weight: 600; }
