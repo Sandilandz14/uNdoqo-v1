@@ -9,6 +9,15 @@
   <link rel="stylesheet" href="../css/styles.css" />
   <link rel="stylesheet" href="../css/pages.css" />
   <link rel="stylesheet" href="../css/contact.css" />
+<style>
+.contact-card > *, #stu-contact-form, #stu-contact-form .form-group, #stu-contact-form .form-row {min-width:0}
+#stu-contact-form [hidden], #enquiry-guide:empty {display:none}
+#stu-contact-form select {text-overflow:ellipsis;padding-inline:10px}
+#enquiry-guide,#message-tip {margin:0;font-size:1rem;line-height:1.55;color:#163d34}
+#enquiry-guide {padding:14px;background:#e5f1ed;border-left:3px solid #146758;border-radius:4px}
+#stu-contact-form :focus-visible {outline:3px solid #146758;outline-offset:2px}
+@media(max-width:480px){#stu-contact-form select {font-size:16px}}
+</style>
 </head>
 
 <body class="contact-page">
@@ -41,7 +50,7 @@
         </div>
         <div class="contact-side-details">
           <p><strong>Email</strong><a href="mailto:ask_stu@outlook.com">ask_stu@outlook.com</a></p>
-          <p><strong>WhatsApp</strong><a href="https://wa.me/27785509649" target="_blank" rel="noopener">Join Now</a></p>
+          <p><strong>WhatsApp</strong><a href="https://wa.me/27785509649" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
         </div>
       </aside>
 
@@ -62,15 +71,42 @@
           </div>
 
           <div class="form-group">
-            <label for="product">Programme of interest</label>
-            <select id="product" name="product" required>
-              <option value="" disabled selected>Select option...</option>
-              <option value="project-eiinasi">Project ||Ei!nasi</option>
-              <option value="project-kora">!Kora Kobab-ada</option>
-              <option value="project-kwaxhosa">KwaXhosa Zibenza Zibutya</option>
-              <option value="Book Consultation">Book Consultation</option>
-              <option value="Book Collab">Book Collaboration</option>
-            </select>
+            <label for="product">How can we help you?</label>
+<select id="product" name="product" required aria-describedby="enquiry-guide">
+<option disabled selected value="">Choose a programme or booking</option>
+<optgroup label="Programmes">
+<option value="project-eiinasi">Project ||Ei!nasi</option>
+<option value="project-kora">!Kora Kobab-ada</option>
+<option value="project-kwaxhosa">KwaXhosa Zibenza Zibutya</option>
+<option value="project-bokoni-auni">Bokoni-|Auni</option>
+</optgroup>
+<optgroup label="Bookings">
+<option value="Book Consultation">Book a Consultation</option>
+<option value="Book Collab">Book Collaboration</option>
+<option value="Book Sandile">Book Sandile to Speak</option>
+</optgroup>
+</select>
+<div id="enquiry-guide" role="status" aria-live="polite" aria-atomic="true"></div>
+<div class="form-group" id="consult-kind" hidden>
+<label for="service">Consultation topic (optional)</label>
+<select name="service" id="service" disabled>
+<option value="">Choose a topic</option>
+<option>Academic consultation</option><option>Translation services</option>
+<option>Corporate consultation</option><option>History</option>
+<option>Identity</option><option>Lineage</option><option>Clan names</option>
+<option>Etymology and word meanings</option><option>Other or multiple topics</option>
+</select></div>
+<div class="form-group" id="talk-kind" hidden>
+<label for="format">Speaking format (optional)</label>
+<select name="format" id="format" disabled><option value="">Choose a format</option>
+<option>Presentation</option><option>Lecture</option><option>Keynote address</option>
+<option>Panel discussion</option><option>Workshop</option><option>Other</option></select></div>
+<div class="form-group" id="partner-info" hidden>
+<label for="organisation">Organisation or institution (optional)</label>
+<input type="text" id="organisation" name="organisation" autocomplete="organization" disabled></div>
+<div class="form-group" id="date-info" hidden>
+<label for="proposed-date">Preferred date (optional)</label>
+<input type="date" id="proposed-date" name="proposed-date" disabled></div>
           </div>
 <div class="form-row">
   <div class="form-group">
@@ -85,10 +121,11 @@
           <div class="form-group">
             
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6" required>Good day STU, I would like to enroll/book this service...</textarea>
+            <p id="message-tip">Tell us how we can help.</p>
+<textarea id="message" name="message" required rows="5" aria-describedby="message-tip"></textarea>
           </div>
 
-          <button type="submit" class="contact-submit-btn">Send Inquiry</button>
+          <button type="submit" class="contact-submit-btn">Send Enquiry</button>
         </form>
       </section>
     </section>
@@ -97,5 +134,38 @@
   <footer><p>Sandile Tukani University © 2026 • Reclaim. Correct. Advance.</p></footer>
   <script src="../js/main.js"></script>
   <script src="../js/contact.js"></script>
+<script>
+(() => {
+ const el = id => document.getElementById(id);
+ const choice = el('product');
+ const topics = {
+  'project-eiinasi': ['Project ||Ei!nasi connects language, history, people and identity. We explore Indigenous mysteries across the languages and cultures of our land, interpret them in today’s terms and ask how Indigenous communities can shape a modern future.', 'What would you like to explore, or what would you like to know about joining?'],
+  'project-kora': ["!Kora Kobab-ada focuses on the !Kora|'ona language, history and heritage.", 'Tell us about your experience with the language or ask about enrolment.'],
+  'project-kwaxhosa': ['KwaXhosa Zibenza Zibutya explores isiXhosa, amaXhosa and ubuXhosa, and the mysteries woven through the language, people and culture.', 'What interests you about isiXhosa, amaXhosa or ubuXhosa?'],
+  'project-bokoni-auni': ['Bokoni-|Auni focuses on communities of the highlands and upper regions of our lands, including speakers of TshiVenda, TjiKalanga, Sepedi, Sekoni and Sekgalaka. We explore their connections to |Auni, Tjwa, !Xoo, !Kora and other Tuu-!Kwi and Khoe-Kwadi cultures.', 'Which communities, languages or historical connections would you like to explore?'],
+  'Book Consultation': ['Request academic or corporate advice, translation, or a consultation on history, identity, lineage, clan names, etymology and word meanings.', 'Briefly describe your question. For translation, include both languages, the length and your deadline. Please leave out private family records.'],
+  'Book Collab': ['Propose a collaboration or strategic partnership with uNdoqo Institute.', 'Describe the project, the outcome you have in mind and how you would like us to contribute.'],
+  'Book Sandile': ['Invite Sandile Tukani to give a presentation, lecture or keynote address, lead a workshop or join a panel.', 'Include the topic, audience, venue or online platform, duration and any alternative dates.']
+ };
+ function refresh(){
+  const key=choice.value, info=topics[key];
+  el('enquiry-guide').textContent=info ? info[0] : '';
+  el('message-tip').textContent=info ? info[1] : 'Tell us how we can help.';
+  const consult=key==='Book Consultation', talk=key==='Book Sandile', partner=key==='Book Collab';
+  for(const [id,visible] of Object.entries({'consult-kind':consult,'talk-kind':talk,'partner-info':partner||talk||consult,'date-info':talk||consult})){
+   const group=el(id);
+   group.hidden=!visible;
+   group.querySelector('input,select').disabled=!visible;
+  }
+ }
+ const q=new URLSearchParams(location.search);
+ const preset=new Map([['Project EiNasi','project-eiinasi'],['Kora Kobab Ada','project-kora'],['KwaXhosa Zibenza Zibutya','project-kwaxhosa'],['Bokoni-|Auni','project-bokoni-auni'],['consultation','Book Consultation'],['collaboration','Book Collab'],['speaking','Book Sandile']]).get(q.get('course')||q.get('type'));
+ if(preset && !choice.value) choice.value=preset;
+ choice.addEventListener('change',refresh);
+ choice.form.addEventListener('reset',()=>setTimeout(refresh,0));
+ window.addEventListener('pageshow',refresh);
+ refresh();
+})();
+</script>
 </body>
 </html>
