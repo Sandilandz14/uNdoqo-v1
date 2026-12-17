@@ -18,7 +18,14 @@
 #stu-contact-form :focus-visible {outline:3px solid #146758;outline-offset:2px}
 @media(max-width:480px){#stu-contact-form select {font-size:16px}}
 </style>
-</head>
+<style>
+#stu-contact-form .form-row{align-items:end}
+#stu-contact-form .form-group{min-width:0}
+#stu-contact-form input,#stu-contact-form textarea,#stu-contact-form select{box-sizing:border-box;max-width:100%}
+@media(max-width:600px){#stu-contact-form .form-row{grid-template-columns:minmax(0,1fr)}
+#stu-contact-form :is(input,textarea,select){font-size:16px}
+.contact-card .contact-form-side{min-width:0;padding:20px 16px}}
+</style></head>
 
 <body class="contact-page">
   <nav class="navbar" role="navigation" aria-label="Main Navigation">
@@ -56,7 +63,10 @@
 
       <!-- FORM SIDE -->
       <section class="contact-form-side">
-        <form id="stu-contact-form" class="contact-form" name="stu-contact" method="POST" data-netlify="true">
+        <form id="stu-contact-form" class="contact-form" name="stu-contact" method="POST" data-netlify="true" action="/pages/enquiry-received.html">
+<input type="hidden" name="subject" data-remove-prefix value="[uNdoqo] Website enquiry">
+<input type="hidden" name="reference" id="phase2-ref">
+
           <input type="hidden" name="form-name" value="stu-contact" />
           
           <div class="form-row">
@@ -133,7 +143,7 @@
 
   <footer><p>Sandile Tukani University © 2026 • Reclaim. Correct. Advance.</p></footer>
   <script src="../js/main.js"></script>
-  <script src="../js/contact.js"></script>
+  
 <script>
 (() => {
  const el = id => document.getElementById(id);
@@ -165,6 +175,44 @@
  choice.form.addEventListener('reset',()=>setTimeout(refresh,0));
  window.addEventListener('pageshow',refresh);
  refresh();
+})();
+</script>
+
+<script>
+(()=>{
+ const form=document.getElementById('stu-contact-form'), ref=document.getElementById('phase2-ref');
+ const topics=new Map([
+ ['project-eiinasi',['Programmes','Project ||Ei!nasi']],
+ ['project-kora',['Programmes','!Kora Kobab-ada']],
+ ['project-kwaxhosa',['Programmes','KwaXhosa Zibenza Zibutya']],
+ ['project-bokoni-auni',['Programmes','Bokoni-|Auni']],
+ ['Book Consultation',['Consultations','Consultation request']],
+ ['Book Collab',['Collaborations','Strategic collaboration']],
+ ['Book Sandile',['Speaking','Speaking invitation']]]);
+ let pending='';
+ form.addEventListener('submit',()=>{
+  const [group,title]=topics.get(form.elements.product.value)||['General','Website enquiry'];
+  if(!ref.value) ref.value='UND-'+Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('').toUpperCase();
+  pending=ref.value;
+  form.elements.subject.value='[uNdoqo]['+group+'] '+title+' | '+pending;
+  try{sessionStorage.setItem('und-pending',pending)}catch{}
+ },true);
+ form.addEventListener('formdata',e=>{
+  if(!pending)return;
+  const details=[];
+  for(const [k,label] of [['service','Topic'],['format','Format'],['organisation','Organisation'],['proposed-date','Date']]){
+   const value=String(e.formData.get(k)||'').trim();
+   if(value)details.push(label+': '+value);
+  }
+  const t=topics.get(e.formData.get('product'));
+  if(t)e.formData.set('message',[t[1],...details,'',e.formData.get('message')].join('\n'));
+ });
+ if(false)form.addEventListener('reset',()=>{
+  const status=document.getElementById('contact-form-status');
+  if(pending && status && !status.hidden && /successfully/i.test(status.textContent)){
+   location.replace('/pages/enquiry-received.html#'+pending);
+  }
+ });
 })();
 </script>
 </body>
