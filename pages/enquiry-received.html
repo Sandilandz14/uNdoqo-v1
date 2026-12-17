@@ -1,0 +1,18 @@
+<!doctype html><html lang="en-ZA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Enquiry received | uNdoqo Institute</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#05221e;color:#102f29;min-height:100svh;display:grid;place-items:center;padding:20px;font:17px/1.55 system-ui}
+main{background:#f8faf5;width:min(100%,610px);padding:clamp(24px,6vw,55px);border-radius:16px;border-top:6px solid #37b69e}
+small{letter-spacing:.13em;font-weight:700;color:#146557}h1{font:normal clamp(36px,6vw,55px)/1.06 Georgia;margin:.5em 0}
+aside{background:#e3f1eb;padding:15px;border-radius:8px}strong{display:block;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:26px}a{color:#07594f;font-weight:600;overflow-wrap:anywhere}nav a:first-child{background:#064b40;color:white;padding:12px 18px;border-radius:6px;text-decoration:none}
+</style></head><body><main><small>uNdoqo INSTITUTE &nbsp; / &nbsp; STU</small>
+<h1>Thank you for getting in touch.</h1><p>We’ve received your enquiry. Our team will review your message and contact you using the details you provided.</p>
+<aside hidden>Keep this reference for follow-up<strong></strong></aside>
+<p>For updates, email <a href="mailto:ask_stu@outlook.com">ask_stu@outlook.com</a>. If you requested a booking, we’ll confirm availability separately.</p>
+<nav><a href="/">Return home</a><a href="/pages/courses">Explore courses</a><a href="/pages/media">Watch episodes</a></nav></main>
+<script>
+let id=location.hash.slice(1);
+try{id=id||sessionStorage.getItem('und-pending');sessionStorage.removeItem('und-pending')}catch{}
+if(/^UND-[A-F0-9]{16}$/.test(id)){document.querySelector('strong').textContent=id;document.querySelector('aside').hidden=false;history.replaceState(null,'','#'+id)}
+</script></body></html>
