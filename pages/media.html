@@ -110,46 +110,73 @@
       </div>
     </div>
 
-    <!-- VIDEO GALLERY -->
-    <section class="media-gallery-section">
-      <h2 class="section-title white-title">
-        Featured Documentary Collection
-      </h2>
+    <section class="media-gallery-section media-event-section" aria-labelledby="event-photos">
+      <h2 id="event-photos" class="section-title white-title">Event Photos</h2>
+      <figure class="media-event-gallery">
+        <div class="media-event-grid">
+          <img src="../assets/images/events/sandile-event-7554.webp"
+               alt="Sandile Tukani standing beside a projector screen in a classroom"
+               width="2048" height="1365" loading="lazy" decoding="async">
+          <img src="../assets/images/events/sandile-event-7542.webp"
+               alt="Sandile Tukani gesturing beside the screen during the event"
+               width="2048" height="1365" loading="lazy" decoding="async">
+        </div>
+        <figcaption>UCT Xhosa Society: Africa Day 2025 Celebration</figcaption>
+      </figure>
+    </section>
 
+    <section class="media-gallery-section" aria-labelledby="youtube-videos">
+      <h2 id="youtube-videos" class="section-title white-title">Featured YouTube Videos</h2>
       <div class="media-gallery-grid">
         <article class="media-gallery-card">
-          <video controls preload="metadata">
-            <source src="../assets/videos/eagle.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-          <h3>Eagle Observation Series</h3>
-          <p>
-            Indigenous ecological observation &amp; natural heritage.
-          </p>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/nyGA-BTDmKc"
+            title="Xhosa People: Name, Meaning, Etymology and Clans"
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <h3>Xhosa People: Name, Meaning, Etymology and Clans</h3>
+          <p><a class="preview-link" href="https://www.youtube.com/watch?v=nyGA-BTDmKc">Watch on YouTube</a></p>
         </article>
 
         <article class="media-gallery-card">
-          <video controls preload="metadata">
-            <source src="../assets/videos/elephant-group.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-          <h3>Elephant Social Structures</h3>
-          <p>
-            Exploring indigenous perspectives on wildlife and social organization.
-          </p>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/Kjn3QZT8518"
+            title="Xhosa Bloodlines: Nkosiyamntu to Gcaleka and Rharhabe"
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <h3>Xhosa Bloodlines: Nkosiyamntu to Gcaleka and Rharhabe</h3>
+          <p><a class="preview-link" href="https://www.youtube.com/watch?v=Kjn3QZT8518">Watch on YouTube</a></p>
         </article>
 
         <article class="media-gallery-card">
-          <video controls preload="metadata">
-            <source src="../assets/videos/wildebeest-group.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-          <h3>Migration Narratives</h3>
-          <p>
-            Movement, memory, and landscape preservation.
-          </p>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/cEkdfu12MkE"
+            title="The Secret Mysteries of Knowledge in South Africa!"
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <h3>The Secret Mysteries of Knowledge in South Africa!</h3>
+          <p><a class="preview-link" href="https://www.youtube.com/watch?v=cEkdfu12MkE">Watch on YouTube</a></p>
         </article>
       </div>
+    </section>
+
+    <section class="media-gallery-section" aria-labelledby="tiktok-videos">
+      <h2 id="tiktok-videos" class="section-title white-title">Latest TikTok Videos</h2>
+      <blockquote
+        class="tiktok-embed"
+        cite="https://www.tiktok.com/@sandile_wamadzikane"
+        data-unique-id="sandile_wamadzikane"
+        data-embed-type="creator"
+        data-embed-from="oembed"
+      >
+        <section><a href="https://www.tiktok.com/@sandile_wamadzikane">@sandile_wamadzikane</a></section>
+      </blockquote>
     </section>
 
     <!-- SOCIAL PORTALS GRID -->
@@ -160,13 +187,6 @@
 
       <div class="preview-grid">
         <article class="preview-card social-portal-card">
-          <div class="social-img-wrapper">
-            <img
-              src="../assets/images/youtube-2026.jpg"
-              alt="YouTube channel analytics"
-              class="social-card-img"
-            />
-          </div>
           <div class="social-card-content">
             <h3>YouTube</h3>
             <p>
@@ -184,13 +204,6 @@
         </article>
 
         <article class="preview-card social-portal-card">
-          <div class="social-img-wrapper">
-            <img
-              src="../assets/images/tiktok-100.jpg"
-              alt="TikTok content stream"
-              class="social-card-img"
-            />
-          </div>
           <div class="social-card-content">
             <h3>TikTok</h3>
             <p>
@@ -208,13 +221,6 @@
         </article>
 
         <article class="preview-card social-portal-card">
-          <div class="social-img-wrapper">
-            <img
-              src="../assets/images/facebook-100.jpg"
-              alt="Facebook historical community"
-              class="social-card-img"
-            />
-          </div>
           <div class="social-card-content">
             <h3>Facebook</h3>
             <p>
@@ -238,6 +244,7 @@
     <p>Sandile Tukani University © 2026 • Reclaim. Correct. Advance.</p>
   </footer>
 
+  <script async src="https://www.tiktok.com/embed.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>
