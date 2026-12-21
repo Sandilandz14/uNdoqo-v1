@@ -38,10 +38,10 @@
 
   <link rel="stylesheet" href="../css/styles.css" />
   <link rel="stylesheet" href="../css/pages.css" />
-  <link rel="stylesheet" href="../css/media.css" />
+  <link rel="stylesheet" href="../css/media.css?v=2" />
 </head>
 
-<body class="dark-block">
+<body class="dark-block media-page">
   <nav class="navbar" role="navigation" aria-label="Main Navigation">
     <a href="../index.html" class="brand">
       <img src="../assets/logo/STU_logo.png" alt="Sandile Tukani University Logo" class="logo-image" />
@@ -70,9 +70,14 @@
   <section class="page-hero">
     <p class="hero-kicker">Archives &amp; Socials</p>
     <h1 class="white-title">Public Media Work</h1>
+    <div class="media-section-links">
+      <a href="#event-photos">Event photos</a>
+      <a href="#youtube-videos">YouTube</a>
+      <a href="#tiktok-videos">TikTok</a>
+    </div>
   </section>
 
-  <main class="section-pad">
+  <main class="media-content">
     <div class="subpage-split-layout media-intro-wrapper">
       <div class="subpage-narrative-block media-white-text">
         <p>
@@ -85,14 +90,14 @@
       <article class="subpage-accent-card">
         <h3>ACTIVE PORTFOLIO COLLABORATIONS</h3>
         <p>
-          <strong>❖ The Popi Show Collaboration:</strong>
+          <strong>The Popi Show Collaboration</strong>
           Multi-disciplinary geographic exploration mapping the river names,
           histories, and cultural etymology of eQonce and kuGompo.
         </p>
       </article>
     </div>
 
-    <!-- METRICS GRID (Updated to reflect removals from image_871a43.png) -->
+    <!-- Media reach -->
     <div class="media-stat-panel">
       <div class="stat-item-box tiktok-stat-box">
         <div class="stat-metric">2.6M+</div>
@@ -106,7 +111,7 @@
 
       <div class="stat-item-box facebook-stat-box">
         <div class="stat-metric">42.4K+</div>
-        <div class="stat-label">Views in the last 365 days</div>
+        <div class="stat-label">Facebook views in the last 365 days</div>
       </div>
     </div>
 
@@ -167,22 +172,34 @@
     </section>
 
     <section class="media-gallery-section" aria-labelledby="tiktok-videos">
-      <h2 id="tiktok-videos" class="section-title white-title">Latest TikTok Videos</h2>
-      <blockquote
-        class="tiktok-embed"
-        cite="https://www.tiktok.com/@sandile_wamadzikane"
-        data-unique-id="sandile_wamadzikane"
-        data-embed-type="creator"
-        data-embed-from="oembed"
-      >
-        <section><a href="https://www.tiktok.com/@sandile_wamadzikane">@sandile_wamadzikane</a></section>
-      </blockquote>
+      <h2 id="tiktok-videos" class="section-title white-title">Recent TikTok Videos</h2>
+      <div class="media-gallery-grid tiktok-video-grid">
+        <article class="media-gallery-card">
+          <iframe src="https://www.tiktok.com/player/v1/7718513776344976661"
+                  title="Qul’ugalele!! on TikTok" loading="lazy" allowfullscreen></iframe>
+          <h3>Qul’ugalele!!</h3>
+          <p><a class="preview-link" href="https://www.tiktok.com/@sandile_wamadzikane/video/7718513776344976661">Watch on TikTok</a></p>
+        </article>
+        <article class="media-gallery-card">
+          <iframe src="https://www.tiktok.com/player/v1/7713580702117383444"
+                  title="Maak ons tee? on TikTok" loading="lazy" allowfullscreen></iframe>
+          <h3>Maak ons tee?</h3>
+          <p><a class="preview-link" href="https://www.tiktok.com/@sandile_wamadzikane/video/7713580702117383444">Watch on TikTok</a></p>
+        </article>
+        <article class="media-gallery-card">
+          <iframe src="https://www.tiktok.com/player/v1/7708772046498483477"
+                  title="Rhabula! on TikTok" loading="lazy" allowfullscreen></iframe>
+          <h3>Rhabula!</h3>
+          <p><a class="preview-link" href="https://www.tiktok.com/@sandile_wamadzikane/video/7708772046498483477">Watch on TikTok</a></p>
+        </article>
+      </div>
+      <p><a class="preview-link" href="https://www.tiktok.com/@sandile_wamadzikane">See all videos on TikTok</a></p>
     </section>
 
     <!-- SOCIAL PORTALS GRID -->
     <section class="social-platform-section">
       <h2 class="section-title white-title">
-        Social Media - subscribe, enjoy, follow, support
+        Follow uNdoqo
       </h2>
 
       <div class="preview-grid">
@@ -244,7 +261,6 @@
     <p>Sandile Tukani University © 2026 • Reclaim. Correct. Advance.</p>
   </footer>
 
-  <script async src="https://www.tiktok.com/embed.js"></script>
   <script src="../js/main.js"></script>
 </body>
 </html>
