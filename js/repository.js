@@ -23,7 +23,7 @@
   function addFilters(entries, trail = []) {
     for (const entry of entries) {
       const path = [...trail, entry.name];
-      if (!trail.length || entry.kind === 'Community') {
+      if (!trail.length || ['Community', 'Pre-Colonial Ethnic Group'].includes(entry.kind)) {
         const key = JSON.stringify(path);
         groups.set(key, entry);
         filter.add(new Option(entry.name, key));
@@ -58,6 +58,21 @@
       const names = document.createElement('p');
       names.textContent = 'Also indexed under ' + entry.aliases.join(', ');
       section.append(names);
+    }
+
+    if (entry.sources?.length) {
+      const references = document.createElement('ul');
+      references.className = 'repository-sources';
+      references.setAttribute('aria-label', 'Sources for ' + entry.name);
+      for (const source of entry.sources) {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = source.url;
+        link.textContent = source.label;
+        item.append(link);
+        references.append(item);
+      }
+      section.append(references);
     }
 
     if (entry.children.length) {

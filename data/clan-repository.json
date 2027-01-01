@@ -566,13 +566,27 @@
   {
     "name": "AmaZulu",
     "kind": "Nation or community",
-    "summary": null,
+    "summary": "The Zulu kingdom expanded in the early nineteenth century through incorporation of communities with their own histories. The royal house and the clans attested in court history are indexed below.",
     "children": [
       {
         "name": "Foundational lineages",
         "kind": "Bloodline group",
         "summary": "Records the founding lineages and houses in the supplied classification.",
-        "children": [],
+        "children": [
+          {
+            "name": "Zulu royal house",
+            "kind": "Ruling House",
+            "summary": "The succession from Mpande to Cetshwayo and Dinuzulu appears in Bryant’s account of the Zulu kingdom.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "A.T. Bryant, Olden Times in Zululand and Natal (1929), pp. 679–681",
+                "url": "https://books.google.com/books/about/Olden_Times_in_Zululand_and_Natal.html?id=tJLrswEACAAJ"
+              }
+            ]
+          }
+        ],
         "aliases": []
       },
       {
@@ -588,29 +602,127 @@
         "summary": "Records communities associated with refuge or migration.",
         "children": [],
         "aliases": []
+      },
+      {
+        "name": "Clans in Zulu royal history",
+        "kind": "Clan index",
+        "summary": "Bryant names these clans in accounts of royal family relationships. The entries record those specific links.",
+        "children": [
+          {
+            "name": "Zungu",
+            "kind": "Clan",
+            "summary": "Bryant identifies Ngqumbazi, Cetshwayo’s mother, as belonging to the Zungu clan.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "A.T. Bryant, Olden Times in Zululand and Natal (1929), p. 680",
+                "url": "https://books.google.com/books/about/Olden_Times_in_Zululand_and_Natal.html?id=tJLrswEACAAJ"
+              }
+            ]
+          },
+          {
+            "name": "Nxumalo",
+            "kind": "Clan",
+            "summary": "Bryant identifies Monase, Mbulazi’s mother, as belonging to the Nxumalo clan.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "A.T. Bryant, Olden Times in Zululand and Natal (1929), p. 680",
+                "url": "https://books.google.com/books/about/Olden_Times_in_Zululand_and_Natal.html?id=tJLrswEACAAJ"
+              }
+            ]
+          },
+          {
+            "name": "Magwaza",
+            "kind": "Clan",
+            "summary": "Bryant identifies the mother of Dinuzulu’s eldest son David as a daughter of Qetuka of the Magwaza clan.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "A.T. Bryant, Olden Times in Zululand and Natal (1929), p. 681",
+                "url": "https://books.google.com/books/about/Olden_Times_in_Zululand_and_Natal.html?id=tJLrswEACAAJ"
+              }
+            ]
+          },
+          {
+            "name": "Mdlalose",
+            "kind": "Clan",
+            "summary": "Bryant identifies Solomon’s mother as a daughter of Ntuzwa of the Mdlalose clan.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "A.T. Bryant, Olden Times in Zululand and Natal (1929), p. 681",
+                "url": "https://books.google.com/books/about/Olden_Times_in_Zululand_and_Natal.html?id=tJLrswEACAAJ"
+              }
+            ]
+          }
+        ],
+        "aliases": []
       }
     ],
     "aliases": [
       "Zulu"
+    ],
+    "sources": [
+      {
+        "label": "Yonah Seleti, State Formation in Nineteenth-century South Africa",
+        "url": "https://sahistory.org.za/archive/book-3-migration-land-and-minerals-making-south-africa-chapter-1-state-formation-nineteenth"
+      }
     ]
   },
   {
     "name": "EmaSwati",
     "kind": "Nation or community",
-    "summary": null,
+    "summary": "The Swazi kingdom grew from an early Ngwane polity led by the Dlamini ruling house. Communities joined at different stages of state formation.",
     "children": [
       {
         "name": "Foundational lineages",
         "kind": "Bloodline group",
         "summary": "Records the founding lineages and houses in the supplied classification.",
-        "children": [],
+        "children": [
+          {
+            "name": "Dlamini",
+            "kind": "Ruling House",
+            "summary": "The Dlamini ruling house led the early Ngwane polity from which the Swazi kingdom developed.",
+            "children": [],
+            "aliases": [
+              "Dlamini royal house"
+            ],
+            "sources": [
+              {
+                "label": "Philip Bonner, The northern Nguni states 1700–1815, pp. 9–26",
+                "url": "https://doi.org/10.1017/CBO9780511563027.005"
+              }
+            ]
+          }
+        ],
         "aliases": []
       },
       {
         "name": "Incorporated communities",
         "kind": "Community history",
         "summary": "Records communities incorporated into the wider polity.",
-        "children": [],
+        "children": [
+          {
+            "name": "Bemdzabuko",
+            "kind": "Historical Community Grouping",
+            "summary": "A grouping of clans associated with the early Swazi state. It includes communities of several origins.",
+            "children": [],
+            "aliases": [
+              "Bemdzabuko clans"
+            ],
+            "sources": [
+              {
+                "label": "UNESCO, General History of Africa, vol. VI",
+                "url": "https://sahistory.org.za/sites/default/files/archive_files/general_history_africa_vi_0.pdf#page=127"
+              }
+            ]
+          }
+        ],
         "aliases": []
       },
       {
@@ -623,12 +735,22 @@
     ],
     "aliases": [
       "Swati"
+    ],
+    "sources": [
+      {
+        "label": "Philip Bonner, The northern Nguni states 1700–1815, pp. 9–26",
+        "url": "https://doi.org/10.1017/CBO9780511563027.005"
+      },
+      {
+        "label": "UNESCO, General History of Africa, vol. VI",
+        "url": "https://sahistory.org.za/sites/default/files/archive_files/general_history_africa_vi_0.pdf#page=127"
+      }
     ]
   },
   {
     "name": "Ndebele",
     "kind": "Nation or community",
-    "summary": null,
+    "summary": "This index brings together distinct histories recorded under the Ndebele name.",
     "children": [
       {
         "name": "Foundational lineages",
@@ -650,6 +772,154 @@
         "summary": "Records communities associated with refuge or migration.",
         "children": [],
         "aliases": []
+      },
+      {
+        "name": "Southern Ndebele",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "Manala and Ndzundza are two historically distinct branches of the Southern Ndebele in South Africa.",
+        "children": [
+          {
+            "name": "Manala",
+            "kind": "Historical Branch",
+            "summary": "Manala is one of the two Southern Ndebele branches covered in this entry.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "South African History Online, Ndebele",
+                "url": "https://sahistory.org.za/article/ndebele"
+              }
+            ]
+          },
+          {
+            "name": "Ndzundza",
+            "kind": "Historical Branch",
+            "summary": "Ndzundza is the other Southern Ndebele branch covered in this entry.",
+            "children": [],
+            "aliases": [],
+            "sources": [
+              {
+                "label": "South African History Online, Ndebele",
+                "url": "https://sahistory.org.za/article/ndebele"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "South African Ndebele"
+        ],
+        "sources": [
+          {
+            "label": "South African History Online, Ndebele",
+            "url": "https://sahistory.org.za/article/ndebele"
+          }
+        ]
+      },
+      {
+        "name": "Mzilikazi’s Ndebele kingdom",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "Mzilikazi of the Khumalo founded the kingdom later centred in what is now Zimbabwe.",
+        "children": [
+          {
+            "name": "Khumalo",
+            "kind": "Ruling Lineage",
+            "summary": "Mzilikazi came from the northern Khumalo, whose territory lay near the Black Mfolozi River.",
+            "children": [],
+            "aliases": [
+              "Kumalo"
+            ],
+            "sources": [
+              {
+                "label": "South African History Online, King Mzilikazi",
+                "url": "https://sahistory.org.za/people/king-mzilikazi"
+              }
+            ]
+          }
+        ],
+        "aliases": [
+          "Mthwakazi",
+          "Matabele",
+          "Zimbabwean Ndebele",
+          "Northern Ndebele"
+        ],
+        "sources": [
+          {
+            "label": "South African History Online, King Mzilikazi",
+            "url": "https://sahistory.org.za/people/king-mzilikazi"
+          }
+        ]
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Northern Nguni izizwe",
+    "kind": "Historical Index",
+    "summary": "Browse named political communities from the late eighteenth and early nineteenth centuries. These entries record a historical affiliation in a particular period. A name can also refer to a clan or lineage in another context.",
+    "children": [
+      {
+        "name": "Mthethwa",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "The Mthethwa polity grew under Dingiswayo. The early Zulu under Shaka were initially within Dingiswayo’s sphere of authority.",
+        "children": [],
+        "aliases": [
+          "amaMthethwa",
+          "Dingiswayo"
+        ],
+        "sources": [
+          {
+            "label": "Yonah Seleti, State Formation in Nineteenth-century South Africa",
+            "url": "https://sahistory.org.za/archive/book-3-migration-land-and-minerals-making-south-africa-chapter-1-state-formation-nineteenth"
+          }
+        ]
+      },
+      {
+        "name": "Ndwandwe",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "Zwide led the Ndwandwe polity, which competed with the Mthethwa and Ngwane for regional power.",
+        "children": [],
+        "aliases": [
+          "amaNdwandwe",
+          "Zwide"
+        ],
+        "sources": [
+          {
+            "label": "Yonah Seleti, State Formation in Nineteenth-century South Africa",
+            "url": "https://sahistory.org.za/archive/book-3-migration-land-and-minerals-making-south-africa-chapter-1-state-formation-nineteenth"
+          }
+        ]
+      },
+      {
+        "name": "Ngwane",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "This entry covers the polity led by the Dlamini house in the history of the Swazi kingdom. Bonner traces its early nucleus to Eshiselweni.",
+        "children": [],
+        "aliases": [
+          "emaNgwane",
+          "Sobhuza I",
+          "early Swazi"
+        ],
+        "sources": [
+          {
+            "label": "Philip Bonner, The northern Nguni states 1700–1815, pp. 9–26",
+            "url": "https://doi.org/10.1017/CBO9780511563027.005"
+          }
+        ]
+      },
+      {
+        "name": "Qwabe",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": "Seleti identifies the Qwabe as one of the principal northern Nguni polities around the end of the eighteenth century.",
+        "children": [],
+        "aliases": [
+          "amaQwabe"
+        ],
+        "sources": [
+          {
+            "label": "Yonah Seleti, State Formation in Nineteenth-century South Africa",
+            "url": "https://sahistory.org.za/archive/book-3-migration-land-and-minerals-making-south-africa-chapter-1-state-formation-nineteenth"
+          }
+        ]
       }
     ],
     "aliases": []
