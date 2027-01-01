@@ -48,31 +48,19 @@
     kind.textContent = entry.kind;
     section.append(heading, kind);
 
-    const description = document.createElement('p');
-    description.textContent = entry.summary || (entry.children.length
-      ? 'Name origins and history are awaiting source review.'
-      : 'This entry is awaiting a sourced profile.');
-    section.append(description);
+    if (entry.summary || !['Clan', 'Alphabetical group', 'Historical grouping', 'Clan index',
+      'Pre-Colonial Ethnic Group', 'Historical Branch', 'Historical Community Grouping'].includes(entry.kind)) {
+      const description = document.createElement('p');
+      description.textContent = entry.summary || (entry.children.length
+        ? 'Name origins and history are awaiting source review.'
+        : 'This entry is awaiting a sourced profile.');
+      section.append(description);
+    }
 
     if (entry.aliases.length) {
       const names = document.createElement('p');
       names.textContent = 'Also indexed under ' + entry.aliases.join(', ');
       section.append(names);
-    }
-
-    if (entry.sources?.length) {
-      const references = document.createElement('ul');
-      references.className = 'repository-sources';
-      references.setAttribute('aria-label', 'Sources for ' + entry.name);
-      for (const source of entry.sources) {
-        const item = document.createElement('li');
-        const link = document.createElement('a');
-        link.href = source.url;
-        link.textContent = source.label;
-        item.append(link);
-        references.append(item);
-      }
-      section.append(references);
     }
 
     if (entry.children.length) {
