@@ -23,7 +23,7 @@
   function addFilters(entries, trail = []) {
     for (const entry of entries) {
       const path = [...trail, entry.name];
-      if (!trail.length || entry.kind === 'Community') {
+      if (!trail.length || ['Community', 'Pre-Colonial Ethnic Group'].includes(entry.kind)) {
         const key = JSON.stringify(path);
         groups.set(key, entry);
         filter.add(new Option(entry.name, key));
@@ -48,11 +48,14 @@
     kind.textContent = entry.kind;
     section.append(heading, kind);
 
-    const description = document.createElement('p');
-    description.textContent = entry.summary || (entry.children.length
-      ? 'Name origins and history are awaiting source review.'
-      : 'This entry is awaiting a sourced profile.');
-    section.append(description);
+    if (entry.summary || !['Clan', 'Alphabetical group', 'Historical grouping', 'Clan index',
+      'Pre-Colonial Ethnic Group', 'Historical Branch', 'Historical Community Grouping'].includes(entry.kind)) {
+      const description = document.createElement('p');
+      description.textContent = entry.summary || (entry.children.length
+        ? 'Name origins and history are awaiting source review.'
+        : 'This entry is awaiting a sourced profile.');
+      section.append(description);
+    }
 
     if (entry.aliases.length) {
       const names = document.createElement('p');

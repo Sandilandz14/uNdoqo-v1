@@ -572,7 +572,15 @@
         "name": "Foundational lineages",
         "kind": "Bloodline group",
         "summary": "Records the founding lineages and houses in the supplied classification.",
-        "children": [],
+        "children": [
+          {
+            "name": "abakwaZulu",
+            "kind": "Royal lineage",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
         "aliases": []
       },
       {
@@ -603,14 +611,30 @@
         "name": "Foundational lineages",
         "kind": "Bloodline group",
         "summary": "Records the founding lineages and houses in the supplied classification.",
-        "children": [],
+        "children": [
+          {
+            "name": "Dlamini",
+            "kind": "Royal lineage",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
         "aliases": []
       },
       {
         "name": "Incorporated communities",
         "kind": "Community history",
         "summary": "Records communities incorporated into the wider polity.",
-        "children": [],
+        "children": [
+          {
+            "name": "Bemdzabuko",
+            "kind": "Historical Community Grouping",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
         "aliases": []
       },
       {
@@ -631,24 +655,6181 @@
     "summary": null,
     "children": [
       {
-        "name": "Foundational lineages",
-        "kind": "Bloodline group",
-        "summary": "Records the founding lineages and houses in the supplied classification.",
-        "children": [],
+        "name": "Southern Ndebele",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": null,
+        "children": [
+          {
+            "name": "Manala",
+            "kind": "Historical Branch",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "Ndzundza",
+            "kind": "Historical Branch",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
         "aliases": []
       },
       {
-        "name": "Incorporated communities",
-        "kind": "Community history",
-        "summary": "Records communities incorporated into the wider polity.",
-        "children": [],
+        "name": "uMthwakazi",
+        "kind": "Pre-Colonial Ethnic Group",
+        "summary": null,
+        "children": [
+          {
+            "name": "Khumalo",
+            "kind": "Royal lineage",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
+        "aliases": []
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "name": "Eastern Nguni",
+    "kind": "Clan index",
+    "summary": "Browse historical izizwe and individual clan names by the first letter of the name stem.",
+    "children": [
+      {
+        "name": "Izizwe",
+        "kind": "Historical grouping",
+        "summary": null,
+        "children": [
+          {
+            "name": "amaMthethwa",
+            "kind": "Pre-Colonial Ethnic Group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaNdwandwe",
+            "kind": "Pre-Colonial Ethnic Group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "emaNgwane",
+            "kind": "Pre-Colonial Ethnic Group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          },
+          {
+            "name": "amaQwabe",
+            "kind": "Pre-Colonial Ethnic Group",
+            "summary": null,
+            "children": [],
+            "aliases": []
+          }
+        ],
         "aliases": []
       },
       {
-        "name": "Refugee and migrant communities",
-        "kind": "Community history",
-        "summary": "Records communities associated with refuge or migration.",
-        "children": [],
+        "name": "Clans and sub-clans",
+        "kind": "Clan index",
+        "summary": null,
+        "children": [
+          {
+            "name": "B",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaBafizini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Baleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Batwi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bayi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Beka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bekwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBelesi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBengani",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBentseni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBikana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bikisha",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bimbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Binda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eziBisini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBiyela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bombo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBomvini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBonga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBongeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBonjeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBopela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bukosini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Bukudu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaBuleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBulose",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaButeiezi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emButweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emBuyeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaBuyiswayo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "C",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaCagwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Caluza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Camane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaCambini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaCebekulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Cele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "amaCi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaCibane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Cili",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ciliza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaCindaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaCinekeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaCiya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Conci",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Conco",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaCubeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaCule",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaCunwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Cweza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaChunwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "amaChubeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "D",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaDani",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Danibe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dasa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaDekeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDelwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Didi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaDimeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDinangwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dindi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDindi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dingila",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dladla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlalisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlambulo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlamini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlamilenze",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlangamandla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaDlanyaweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaDlanyokeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDlelanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlepu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emDletsheni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDlodlo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlokolo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlomo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dludla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dlungwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dobo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dondo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dongo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dongwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dosi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Duba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dubazane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dube",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Duma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dumisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dunge",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaDungeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaDwaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Dwadwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "F",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaFakazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Fakude",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Fihlela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Finca",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Fohla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Fushane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Fuze",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "G",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaGabela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gabuza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gambu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gamede",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "oGangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGasa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gasela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eGazini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emGazini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGazu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gcaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gcabasha",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emGcazini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGcwabaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gcwale",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gcwele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gcwentsa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gebashe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gebuza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaGengeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGeza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gininda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Goba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emGobozini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGoqo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Goqolo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaGozini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGqoli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gubela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gubele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gile",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emGulweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGuma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gumbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gumede",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gutshwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gwabalanda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaGwabeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaGwabini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gwayi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Gwazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "H",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaHadasi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHamuzeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaHankomo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hawule",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Heledwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hlabe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hlabisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hlanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "enHlangwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "enHlanzini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaHlatshwako",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHlavuleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHlekwaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaHloko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hlongwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Hlope",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHlungeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHlungwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaHlutshini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "J",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaJaca",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jali",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaJama",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Janqaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jeza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jikishi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jili",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jivane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jiyako",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jiyane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaJuqwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaJuzazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Jwaha",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "K",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaKaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaKabeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKakaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kambule",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kanyile",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kasibe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kati",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kawa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kazibuko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ebuKazini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKenisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Keswa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Komo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "imKonongozi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKosa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ebuKosini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKoza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kubeka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kubisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kuboni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaKuluseni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKumalo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kunene",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kungeka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emKungwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKushwayo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaKuzeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaKuzwayo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kwela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kwenene",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Kweyama",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "L",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaLamule",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lamuzeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Langa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaLanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eLangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaLangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaLata",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaLebukeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaLembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lembete",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Limako",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Linda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lubelo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lucu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Luleka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lumbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lusaseni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lushaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lushozi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Lutuli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Luvuno",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "M",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaMabala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabandla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabaso",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabida",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabika",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabiya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maboko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Macaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Macinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Macutwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Made",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madiba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madide",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madisi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madlala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madolo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madonda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Madontsela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maduna",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mafayela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magangane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magijima",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magonondo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magoso",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magqiba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMagubane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magujwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Magwaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mahawu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mahaye",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mahlanjeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mahloko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mahwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Majola",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Majozi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makalima",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makanya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makasini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makatini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makoba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makowa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Makunga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Malevu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Malinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maluleka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Malunga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Malwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eziMamaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaManana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mandlabomvu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maneyi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mangazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Manqele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Manyoni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Manzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mapalala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mapanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mapela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mapikela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mapumulo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masango",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maseko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mashabana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mashazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mashiyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mashiyi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mashwabade",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masimula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masindane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masizi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masoka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masondo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Masuku",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mate",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matebula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mateku",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMatenjwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matobela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matodlana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matofa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matomela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matontsi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matshilitshili",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matubi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matumbwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matundu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Matwebula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mavimbela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mavundla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mavuso",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Maya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mayatula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mayeza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mavisela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mazamane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mazibuko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbamali",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbambo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbanda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbandlwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbanjwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbantsela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbantshi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbanzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbateni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMbatu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbava",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbayini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbedwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMbeje",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbekambekane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbelu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbibi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbidamkono",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbilini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eMbo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMbokazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbombela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbona",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbonambi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbongwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbotweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbovaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbudaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMbudu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMbulwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMbutu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbuyisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mbuzane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMcanyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mcosa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mcumane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mcutama",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdabe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdadane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdanda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdlalose",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdlangati",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdlopane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdluli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mdolomba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Melwase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Memela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mesabanaye",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Meyiwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMfeka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mfekane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mfene",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMfeneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMfungeli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mfusi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgabadeli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgabi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgaga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgidlana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgwaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mgwebu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhayi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhila",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhlanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhlanzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhlezane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhlungu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mhlwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Miya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mjwaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkandantsimbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkomazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkonjisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkonto",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkulisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkumalo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkhangwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkwalo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkwanazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mkwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlambo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlamlilo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlanda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlandelalanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlanduli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlawu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMleta",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mlilo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mloyi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnandi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnawe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mndaweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mngisi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mngoma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mngomezulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnguni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnjoba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnomiya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mngqobokazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mntaka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mntanti",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mntwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mnyati",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Molife",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mota",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpandeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpangela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpanini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpanza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMpembeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMpetisane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpofane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaMpondweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "amaMpondomusa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMposhane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mposhosho",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mposula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpukunyoni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpumuza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpungose",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpungulo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mpunzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msengane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msezane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msibi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msimamo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msimang",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msiya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Msweli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtabela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtalane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtambo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtangala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mteku",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtenjane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtetwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtimkulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtiyane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtobi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaMtwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mtwazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mude",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mukabelala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mungwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Muti",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mutwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvambo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvelase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvemve",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvewe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvubu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mvuyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mwangase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mweli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Myeki",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Myeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mveza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Myisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Myweba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mzimba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mzondeki",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mzozoyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mzwilini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabasa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mabokwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eMeyiwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Mfekaye",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "N",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "eNadi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Naya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNcadini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNcala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncamane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncamu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncengo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNcobeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNcolosi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncongo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncube",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNcubeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNcwabeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNcwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ncwangaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNcwangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNcwecwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndabandaha",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndaleka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndamane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndawonde",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndawu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndebele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndelu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndimande",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndlalisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndlanyisa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNdlazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNdlazini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNdlela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndlovu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndonyela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nduli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndumo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nduna",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndunakazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndwalana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ndwandwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNembeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNembi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nene",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ekuNene",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNgadini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNgangeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNgatini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNgcobo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngcolosi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngcoya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngiba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngidi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngobe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngobende",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngoloyi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngomane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngongoma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngquma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngubakazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngubo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNgwaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNgwekazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNgweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNgwenya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngxanga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ngxongo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nibele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njakazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njali",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njapa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNjeke",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njilo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Njokwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkabane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkabinde",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkabini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkalane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkehli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkomo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkomonde",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nkonyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNkonyaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNkosi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emNkulwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNkumba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "iziNkumbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eNkundosi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNkwanyaneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNobeta",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nomagcino",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nomandla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nomatiti",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nqibilika",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nqibuka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "esiNqileni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNqayini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nqolweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNqondweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNtaka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNtanjeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNtanzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntenga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntenza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nteta",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntete",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntingana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlamvu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlangoti",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlangubela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlanthla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlanzini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlapo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlebela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntleko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntloko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntlozi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntobela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntombela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntonga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntozabantu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntozake",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNtsele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNtseleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNtshalini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNtshangase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshetshe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshide",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshingila",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshiza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntshoko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNtsibande",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntsibanyoni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntsiko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntsinde",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntsipo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntsweleba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntuli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ntuluzele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nxaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nxamalala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nxasane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nxele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nxumalo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNyamandeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "oNyamvini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNyamvu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyandeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNyandwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNyanzi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyatela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyati",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "oNyavini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNyavu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyawo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyawose",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyembezi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyide",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNyiseni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNyoka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyongo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyongwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyovane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nyuswa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nzaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nzima",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nzimagwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Nzimande",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNzimeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNzimubomvu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaNzobeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaNzuza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "P",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaPahla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Pahlane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "esiPahleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaPakati",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Pamla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Paza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Pele",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaPepeteni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaPota",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaPiseni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaPondla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Poswa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Pingula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "Q",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "emaQadini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Qanyini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Qungebeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaQwabe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Qwadini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Qwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "S",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "emaSabeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSamini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSangweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSanini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSebeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSelekwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSeme",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sengali",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sengqela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sengwayo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Senzela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shabalala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shabane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shabangu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "oShabeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaShangase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shange",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shebi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shelembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sheshelengwana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shoba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shobeda",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaShobeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaShongwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Shuku",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaShwawini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSibankulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sibaya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sibeko",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSibini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSibiya",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sidinane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sid",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sidumo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sigudo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sigwaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sikakane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sikalo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSikaza",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sikonde",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sikosana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sililo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Simbi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Simelane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sipamla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sishi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sitebe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sitole",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sive",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Siveshe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sivuli",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Siwela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Siwimbo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sokala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sokani",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sokela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sokulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSomini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaSondezi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Soni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Soshenge",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Sosibo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaSutshweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "T",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaTabete",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tango",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "ebaTenjini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaTembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "enTlangwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "enTlanzini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tobela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tole",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaTolweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "abakwaTolo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaToto",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tseka",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tsengiwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tshibi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Tshinga",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaTulini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaTusi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "eTusini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaTwahla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaTwala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "abaTwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "V",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaVezi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Vilakazi",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emVuleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaVuma",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaVundla",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Vundle",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaVuneni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "W",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaWabane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Wosiyana",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Wushe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "X",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaXaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xakekile",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaXasibeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaXimba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xoba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xolo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Xesibeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "Y",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaYani",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Yende",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Yeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Yimba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emeYiwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaYizeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaYobeni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          },
+          {
+            "name": "Z",
+            "kind": "Alphabetical group",
+            "summary": null,
+            "children": [
+              {
+                "name": "kwaZaba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zaca",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zelemu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zeleni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zembezembe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zibani",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zidumbu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zigode",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zikabane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zikalala",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zikali",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zimande",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zimase",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zimba",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zimu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zincume",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zindela",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zingitwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Ziqubu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zita",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaZizini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaZodwa",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emaZolweni",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zondo",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zubane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zukula",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zulu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "emZulwini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "kwaZungu",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zwane",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zwanini",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              },
+              {
+                "name": "Zwezwe",
+                "kind": "Clan",
+                "summary": null,
+                "children": [],
+                "aliases": []
+              }
+            ],
+            "aliases": []
+          }
+        ],
         "aliases": []
       }
     ],
